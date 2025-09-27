@@ -1,0 +1,14 @@
+prefix=/c/Users/Administrator/Desktop/ffmpeg/ffmpeg-cuda-8.0_install
+exec_prefix=${prefix}
+libdir=/c/Users/Administrator/Desktop/ffmpeg/ffmpeg-cuda-8.0_install/lib
+includedir=/c/Users/Administrator/Desktop/ffmpeg/ffmpeg-cuda-8.0_install/include
+
+Name: libavutil
+Description: FFmpeg utility library
+Version: 60.8.100
+Requires: 
+Requires.private: 
+Conflicts:
+Libs: -L${libdir}  -lavutil 
+Libs.private: -lm -luser32 -lbcrypt -latomic
+Cflags: -I${includedir}

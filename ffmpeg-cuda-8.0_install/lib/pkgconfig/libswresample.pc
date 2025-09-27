@@ -1,0 +1,14 @@
+prefix=/c/Users/Administrator/Desktop/ffmpeg/ffmpeg-cuda-8.0_install
+exec_prefix=${prefix}
+libdir=/c/Users/Administrator/Desktop/ffmpeg/ffmpeg-cuda-8.0_install/lib
+includedir=/c/Users/Administrator/Desktop/ffmpeg/ffmpeg-cuda-8.0_install/include
+
+Name: libswresample
+Description: FFmpeg audio resampling library
+Version: 6.1.100
+Requires: 
+Requires.private: libavutil >= 60.8.100
+Conflicts:
+Libs: -L${libdir}  -lswresample 
+Libs.private: -lm -latomic
+Cflags: -I${includedir}

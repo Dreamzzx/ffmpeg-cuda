@@ -1,0 +1,14 @@
+prefix=/c/Users/Administrator/Desktop/ffmpeg/ffmpeg-cuda-8.0_install
+exec_prefix=${prefix}
+libdir=/c/Users/Administrator/Desktop/ffmpeg/ffmpeg-cuda-8.0_install/lib
+includedir=/c/Users/Administrator/Desktop/ffmpeg/ffmpeg-cuda-8.0_install/include
+
+Name: libswscale
+Description: FFmpeg image rescaling library
+Version: 9.1.100
+Requires: 
+Requires.private: libavutil >= 60.8.100
+Conflicts:
+Libs: -L${libdir}  -lswscale 
+Libs.private: -lm -latomic
+Cflags: -I${includedir}
